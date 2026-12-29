@@ -4,11 +4,13 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [3.2.0] - 2026-11-06
 
+Version 3.1.0 was never published to npm, so its changes are first available in this release.
+
 ### Added
 
 - TypeScript type declarations (`dist/wrap-chars.d.ts`), exposed through the `types` field and `exports`. Includes a `WrapOptions` interface for the `params` object.
 
-## [3.1.0] - 2026-11-06
+## [3.1.0] - Not published
 
 ### Changed
 
@@ -84,7 +86,7 @@ A big tidy-up: hardened, modernised, and made accessible. Versions 2.3 and 2.4 w
 - Original version.
 
 [3.2.0]: https://github.com/Adasha/wrap-chars/releases/tag/v3.2.0
-[3.1.0]: https://github.com/Adasha/wrap-chars/releases/tag/v3.1.0
+[3.1.0]: https://github.com/Adasha/wrap-chars
 [3.0.0]: https://github.com/Adasha/wrap-chars/releases/tag/v3.0.0
 [2.4.0]: https://github.com/Adasha/wrap-chars
 [2.3.0]: https://github.com/Adasha/wrap-chars
