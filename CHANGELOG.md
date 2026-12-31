@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- The licence is now given as `LGPL-3.0-or-later` rather than `LGPL-3.0`, so you can choose to use the package under version 3 of the LGPL or any later version. The old identifier has been deprecated by SPDX.
+
 ## [3.2.0] - 2026-11-06
 
 Version 3.1.0 was never published to npm, so its changes are first available in this release.
@@ -85,6 +91,7 @@ A big tidy-up: hardened, modernised, and made accessible. Versions 2.3 and 2.4 w
 
 - Original version.
 
+[Unreleased]: https://github.com/Adasha/wrap-chars/compare/v3.2.0...HEAD
 [3.2.0]: https://github.com/Adasha/wrap-chars/releases/tag/v3.2.0
 [3.1.0]: https://github.com/Adasha/wrap-chars
 [3.0.0]: https://github.com/Adasha/wrap-chars/releases/tag/v3.0.0
