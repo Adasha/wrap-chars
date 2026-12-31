@@ -8,7 +8,7 @@
     "email": "adasha76@outlook.com",
     "url": "http://adasha.com"
   },
-  "license": "LGPL-3.0",
+  "license": "LGPL-3.0-or-later",
   "exports": {
     ".": {
       "types": "./dist/wrap-chars.d.ts",

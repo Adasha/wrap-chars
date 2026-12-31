@@ -227,7 +227,7 @@ npm run lint        # check code style
 npm run build       # build dist/ (ES module, classic script and type declarations)
 ```
 
-The `tests` folder also contains some HTML pages for eyeballing the results, including an interactive test suite with controls for every option. These import the source as a module, so need serving over HTTP rather than opening directly, e.g. with `npx serve` from the project folder.
+The `tests` folder also contains an interactive HTML test page for eyeballing the results, with controls for every option. It imports the source as a module, so needs serving over HTTP rather than opening directly, e.g. with `npx serve` from the project folder.
 
 ## Version history
 
@@ -243,7 +243,7 @@ The `tests` folder also contains some HTML pages for eyeballing the results, inc
 
 ## Licence
 
-Released under the [GNU Lesser General Public License v3.0](LICENSE). As the LGPL builds on the GNU General Public License, a copy of that is included too, in [COPYING](COPYING).
+Released under the [GNU Lesser General Public License v3.0](LICENSE) or later. As the LGPL builds on the GNU General Public License, a copy of that is included too, in [COPYING](COPYING).
 
 ## AI usage disclosure
 
